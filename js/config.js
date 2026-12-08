@@ -24,14 +24,14 @@ const ART_FIELDS = {
 window.ARCHIVE_CONFIG = {
   siteName: "The Archive",
   headline: "Every record, sketch &amp; <em>silhouette</em> — in one place.",
-  intro: "Search across the Music Library, Graphic Archive and Fashion Archive. Type anything — an artist, a title, a label, a year, a designer or a colour.",
+  intro: "Search across the V Music Library, Graphic Archive and Fashion Archive. Type anything — an artist, a title, a label, a year, a designer or a colour.",
   searchHint: "Search records, artworks and garments…",
   homeAccent: "#16140F",
   pageSize: 48,
 
   labs: {
     music: {
-      name: "Music Library",
+      name: "V Music Library",
       short: "Music",
       accent: "#D9480F",
       description: "Vinyl LPs, 12″ and 7″ singles — from Cantopop classics and city pop to jazz, classical and electronic.",
@@ -40,9 +40,10 @@ window.ARCHIVE_CONFIG = {
       creatorNoun: ["artist", "artists"],
       source: {
         // Option A: the Excel file inside the /data folder
-        url: "data/VinylStock.xlsx",
+        // url: "data/VinylStock.xlsx",
         // Option B: a Google Sheet → File › Share › Publish to web › Entire document › Microsoft Excel (.xlsx)
         // url: "https://docs.google.com/spreadsheets/d/e/XXXXXXXX/pub?output=xlsx",
+        url: https://docs.google.com/spreadsheets/d/e/2PACX-1vR5AhsCnl9n7oZwrKAqNH4HRAi6UXuI7wiJza_9h1saENn89rt99-rY04ZluOP46dAKILQBzPQd0dVl/pub?output=xlsx
         sheets: [
           { name: "Existing Stock (14-9-26)", prefix: "VML-",  location: "VML"  },
           { name: "Existing Stock (329)",     prefix: "A328-", location: "A328" }

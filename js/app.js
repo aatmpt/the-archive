@@ -370,7 +370,7 @@
     if (k === "music") {
       const fresh = items.filter((i) => i.isNew);
       const picks = (fresh.length ? fresh : items).slice(-3);
-      const fb = [{ title: "Side A", creator: "Music Library" }, { title: "33⅓", creator: "Vinyl" }, { title: "Side B", creator: "Archive" }];
+      const fb = [{ title: "Side A", creator: "V Music Library" }, { title: "33⅓", creator: "Vinyl" }, { title: "Side B", creator: "Archive" }];
       return `<div class="fan">${[0, 1, 2].map((j) => { const i = picks[j] || fb[j]; return `<div class="cover mini m${j}">${disc(i)}${sleeve(i)}</div>`; }).join("")}</div>`;
     }
     const imgs = items.filter((i) => i.image).slice(0, 3);
