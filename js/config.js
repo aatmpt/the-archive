@@ -43,7 +43,7 @@ window.ARCHIVE_CONFIG = {
         // url: "data/VinylStock.xlsx",
         // Option B: a Google Sheet → File › Share › Publish to web › Entire document › Microsoft Excel (.xlsx)
         // url: "https://docs.google.com/spreadsheets/d/e/XXXXXXXX/pub?output=xlsx",
-        url: https://docs.google.com/spreadsheets/d/e/2PACX-1vR5AhsCnl9n7oZwrKAqNH4HRAi6UXuI7wiJza_9h1saENn89rt99-rY04ZluOP46dAKILQBzPQd0dVl/pub?output=xlsx
+           url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vR5AhsCnl9n7oZwrKAqNH4HRAi6UXuI7wiJza_9h1saENn89rt99-rY04ZluOP46dAKILQBzPQd0dVl/pub?output=xlsx",
         sheets: [
           { name: "Existing Stock (14-9-26)", prefix: "VML-",  location: "VML"  },
           { name: "Existing Stock (329)",     prefix: "A328-", location: "A328" }
